@@ -1,0 +1,10 @@
+* -text
+*.cs diff=csharp
+*.dat -text
+*.dll -text
+*.bundle -text
+*.masterbundle -text
+*.heightmap -text
+*.splatmap -text
+*.png -text
+*.hierarchy -text

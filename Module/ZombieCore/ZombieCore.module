@@ -1,0 +1,12 @@
+{
+    "IsEnabled": true,
+    "Name": "ZombieCore",
+    "Version": "1.0.0.0",
+    "Assemblies": [
+        {
+            "Path": "/ZombieCore.dll",
+            "Role": "Client",
+            "Load_As_Byte_Array": false
+        }
+    ]
+}

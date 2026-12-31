@@ -1,0 +1,14 @@
+/Tests/Logs/
+/dist/
+/Module/ZombieCore/*.dll
+Library/
+Temp/
+UserSettings/
+obj/
+/Unity/Build/
+/Unity/Make.log
+/Unity/Logs/
+/Unity/ProjectSettings/*
+!/Unity/ProjectSettings/ProjectVersion.txt
+/Unity/Packages/packages-lock.json
+/Unity/Assets/Crowd.mat*
